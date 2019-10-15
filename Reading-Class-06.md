@@ -16,4 +16,4 @@ With URLs and verbs, the client can initiate requests to the server. In return, 
 **2xx:** Successful This tells the client that the request was successfully processed. The most common code is 200 OK. For a GET request, the server sends the resource in the message body.
 **3xx:** Redirection This requires the client to take additional action. The most common use-case is to jump to a different URL in order to fetch the resource.
 **4xx:** Client Error These codes are used when the server thinks that the client is at fault, either by requesting an invalid resource or making a bad request. The most popular code in this class is 404 Not Found, which everyone will identify with. 404 indicates that the resource is invalid and does not exist on the server.
-**5xx: **Server Error This class of codes are used to indicate a server failure while processing the request. The most commonly used error code is 500 Internal Server Error.
+**5xx:** Server Error This class of codes are used to indicate a server failure while processing the request. The most commonly used error code is 500 Internal Server Error.
