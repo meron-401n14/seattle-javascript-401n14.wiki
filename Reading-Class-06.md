@@ -7,10 +7,10 @@ Communication between a host and a client occurs, via a request/response pair. T
 # URLs
 At the heart of web communications is the request message, which are sent via Uniform Resource Locators (URLs).
 GET: fetch an existing resource. The URL contains all the necessary information the server needs to locate and return the resource.
-# POST: create a new resource. POST requests usually carry a payload that specifies the data for the new resource.
-# PUT: update an existing resource. The payload may contain the updated data for the resource.
-# DELETE: delete an existing resource.
-# Status Codes
+** POST:** create a new resource. POST requests usually carry a payload that specifies the data for the new resource.
+**PUT:** update an existing resource. The payload may contain the updated data for the resource.
+**DELETE:** delete an existing resource.
+**Status Codes**
 With URLs and verbs, the client can initiate requests to the server. In return, the server responds with status codes and message payloads. The status code is important and tells the client how to interpret the server response. The HTTP spec defines certain number ranges for specific types of responses:
 **1xx: **Informational Messages This class of codes was introduced in HTTP/1.1 and is purely provisional. The server can send a Expect: 100-continue message, telling the client to continue sending the remainder of the request, or ignore if it has already sent it. HTTP/1.0 clients are supposed to ignore this header.
 **2xx:** Successful This tells the client that the request was successfully processed. The most common code is 200 OK. For a GET request, the server sends the resource in the message body.
